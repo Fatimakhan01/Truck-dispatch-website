@@ -99,7 +99,7 @@ const Contact = () => {
 
               <div>
                 <h3 className="font-semibold">Office</h3>
-                <p>Uk, Texas, USA</p>
+                <p>Dallas, Texas, USA</p>
               </div>
             </div>
 
